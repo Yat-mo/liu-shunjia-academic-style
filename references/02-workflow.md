@@ -44,7 +44,7 @@
 | --- | --- | --- |
 | `light` | 使用者說「稍微潤色」「小改」 | 修語氣、連接詞、口語化表達，不重排論證 |
 | `standard` | 普通論文潤色或未指定 | 調整句法密度、段落推進、限定語和文獻對話 |
-| `high-fidelity` | 使用者明確說「更像」「高保真」「刘舜佳式」 | 優先貼近目標語料的句式、節奏與謹慎表達，但不複製、不冒充、不新增事實 |
+| `high-fidelity` | 使用者明確說「更像」「高保真」「刘舜佳式」「更有刘舜佳味道」 | 先啟動八層推理圖譜與九模組約束，再復現起句方式、長句內部結構、判斷落點、段尾收束、連接詞功能和實證結果解釋順序；在內容保真前提下避免泛泛中文學術腔 |
 
 ## 5. Protected spans
 
@@ -68,6 +68,8 @@
 4. 加入必要限定語：可能、在一定程度上、表明、意味著、取決於。
 5. 用多分句承載條件、機制、結果，但避免堆砌。
 6. 回讀檢查是否改動了 protected spans。
+
+若進入 `high-fidelity`，先讀取 `12-eight-layer-reasoning-map.md` 和 `13-nine-module-constraint-architecture.md`，建立研究對象、概念區分、分析操作與判斷閾值；再讀取 `09-micro-style-fingerprint.md`、`10-before-after-style-calibration.md`、`11-anti-generic-academic-tone.md`，進行微觀風格注入。
 
 ## 7. 回讀檢查
 

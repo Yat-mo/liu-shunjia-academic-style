@@ -24,6 +24,12 @@
 - `references/close-reading/13-expression-pattern-bank.md`：第二輪表達模式庫。
 - `references/close-reading/14-strict-close-reading-validation.md`：覆蓋率與誠實邊界驗證。
 
+## 高保真架構文件
+
+- `references/12-eight-layer-reasoning-map.md`：八層推理架構圖譜。
+- `references/13-nine-module-constraint-architecture.md`：九模組約束架構。
+- `references/14-high-fidelity-evaluation-rubric.md`：高保真評估 Rubric。
+
 ## 第一輪與輔助文件
 
 - `references/close-reading/06-per-paper-close-reading.md`：第一輪逐篇精讀卡。

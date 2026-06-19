@@ -6,7 +6,7 @@ description: |
 
 # Liu Shunjia Academic Style
 
-這是一個中文經驗經濟學論文風格改寫 Skill。目標是讓草稿在句法結構、論證節奏、學術謹慎性、段落推進方式和文獻對話方式上，更接近本地 48 篇目標語料中可觀察到的寫法；不是冒充作者，也不是複製原文。
+這是一個中文經驗經濟學論文風格改寫 Skill。目標是讓草稿在研究對象構造、概念區分、分析操作、判斷閾值、句法結構、段落推進和文獻對話方式上，更接近本地 48 篇目標語料中可觀察到的寫法；不是冒充作者，也不是複製原文。
 
 需要核查風格來源和語料依據時，讀取 `references/close-reading-index.md`。
 
@@ -53,7 +53,7 @@ description: |
 
 - `light`：只修正學術語氣、連接詞和明顯口語化表達，不重排論證。
 - `standard`：保留原意，調整句法密度、段落推進、限定語和文獻對話方式。
-- `high-fidelity`：盡量貼近目標語料的句式、論證節奏和謹慎表達，但仍不得複製原文、冒充作者或新增事實。
+- `high-fidelity`：不只是提高學術化程度，而是先啟動八層推理圖譜與九模組約束，復現目標語料的研究對象構造、概念區分、分析操作、判斷閾值、起句方式、長句內部結構、段尾收束、連接詞功能和實證結果解釋順序。在內容保真前提下，盡量避免泛泛中文學術腔。
 
 完整流程見 `references/02-workflow.md`。
 
@@ -77,7 +77,7 @@ description: |
 2. 判斷任務模式：改寫、診斷、草稿生成、文獻綜述重寫、結果解釋、政策建議潤色。
 3. 判斷段落類型與改寫強度。
 4. 標記 protected spans，避免改動核心事實。
-5. 依據目標風格改寫：長句中的條件—機制—結果結構、背景—缺口—本文處理的推進順序、因果關係的謹慎限定、結果對空間效應/異質性/穩健性的回扣、政策含義受制於實證結果。
+5. 依據目標風格改寫：先構造研究對象與分析操作，再處理長句中的條件—機制—結果結構、背景—缺口—本文處理的推進順序、因果關係的謹慎限定、結果對空間效應/異質性/穩健性的回扣、政策含義受制於實證結果。如果使用者明確要求「更像」「更有刘舜佳味道」「高保真」，必須優先讀取 `references/12-eight-layer-reasoning-map.md`、`references/13-nine-module-constraint-architecture.md`、`references/09-micro-style-fingerprint.md`、`references/10-before-after-style-calibration.md`、`references/11-anti-generic-academic-tone.md`，再執行改寫。
 6. 回讀檢查：內容保真、因果謹慎、引用風險、術語一致、過度模仿風險。
 
 需要可執行規則時讀取 `references/06-rewrite-rules.md`；需要完整質檢表時讀取 `references/08-quality-checklist.md`。
@@ -134,5 +134,11 @@ description: |
 | 可執行改寫規則 | `references/06-rewrite-rules.md` |
 | 多任務輸出契約 | `references/07-output-contracts.md` |
 | 最終質檢 | `references/08-quality-checklist.md` |
+| 高保真微觀風格指紋 | `references/09-micro-style-fingerprint.md` |
+| 普通表達到目標風格的對照 | `references/10-before-after-style-calibration.md` |
+| 防止泛泛中文學術腔 | `references/11-anti-generic-academic-tone.md` |
+| 八層推理架構圖譜 | `references/12-eight-layer-reasoning-map.md` |
+| 九模組約束架構 | `references/13-nine-module-constraint-architecture.md` |
+| 高保真評估 Rubric | `references/14-high-fidelity-evaluation-rubric.md` |
 | 語料與精讀依據 | `references/close-reading-index.md` |
 | 人工測試用例 | `references/test-cases.md` |
