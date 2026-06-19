@@ -1,0 +1,9 @@
+interface:
+  display_name: "Liu Shunjia Academic Style"
+  short_description: "Revise Chinese empirical economics prose with protected facts and target style checks"
+  icon: "📚"
+  brand_color: "#2F5D50"
+  default_prompt: "Use this skill to revise or diagnose a Chinese empirical economics paper paragraph while preserving facts, citations, methods, and results."
+
+policy:
+  allow_implicit_invocation: true
